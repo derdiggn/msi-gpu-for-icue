@@ -20,7 +20,7 @@ env:
   # renovate: datasource=nuget registryUrl=https://community.chocolatey.org/api/v2/ depName=innosetup
   INNOSETUP_VERSION: 6.7.1
   # renovate: datasource=nuget registryUrl=https://www.powershellgallery.com/api/v2/ depName=PSScriptAnalyzer
-  PSSCRIPTANALYZER_VERSION: 1.24.0
+  PSSCRIPTANALYZER_VERSION: 1.25.0
 
 jobs:
   build-test:
